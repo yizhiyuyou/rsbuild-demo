@@ -1,0 +1,2 @@
+# rsbuild-demo
+test
